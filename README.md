@@ -321,7 +321,7 @@ This project is licensed under the **MIT License**.
 
 🎓 Computer Science Engineering Student
 
-📧 Email: *your-email@example.com*
+📧 Email: *nithinn103n@gmail.com*
 
 🔗 GitHub: https://github.com/nithinn103n-coder
 
